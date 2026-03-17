@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(231, 226, 221);
+
+}
+.hero{
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 20px;
+}
+.links li a{
+    text-decoration: none;
+    color: black;
+}
+.profile-picture{
+    text-align: center;
+    margin-top: 20px;
+}
+.social-links{
+    text-align: center;
+    margin-top: 20px;
+}
+.container{
+    max-width: 800px;
+    margin: 0 auto;
+    align-items: center;
+}
+.about-me{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
